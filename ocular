@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>Clinical Pharmacology Veterinary Quiz</title>
+<style>
+body { font-family: Arial; background:#f2f4f7; padding:20px; }
+.container { background:white; max-width:900px; margin:auto; padding:25px; border-radius:10px; }
+h1 { text-align:center; }
+.question { margin-bottom:18px; }
+label { display:block; margin-left:20px; }
+button { padding:12px 25px; font-size:16px; background:#2563eb; color:white; border:none; border-radius:6px; }
+.result { margin-top:20px; font-size:18px; font-weight:bold; }
+</style>
+</head>
+
+<body>
+<div class="container">
+<h1>Clinical Pharmacology Veterinary Quiz</h1>
+<p><b>คำชี้แจง:</b> เลือกคำตอบที่ถูกต้องที่สุด (20 ข้อ)</p>
+
+<form id="quiz">
+
+<!-- 1 -->
+<div class="question">
+<p>1. ยาหยอดตาที่เป็น lipophilic จะผ่าน cornea ได้ดีเนื่องจากเหตุใด</p>
+<label><input type="radio" name="q1" value="a"> ผ่าน stroma ได้ดี</label>
+<label><input type="radio" name="q1" value="b"> ผ่าน epithelial lipid layer ได้</label>
+<label><input type="radio" name="q1" value="c"> ไม่แตกตัวในน้ำตา</label>
+<label><input type="radio" name="q1" value="d"> ไม่ถูก tear wash-out</label>
+</div>
+
+<!-- 2 -->
+<div class="question">
+<p>2. เหตุใดการหยอดตาครั้งละ 1 หยดจึงเหมาะสมที่สุด</p>
+<label><input type="radio" name="q2" value="a"> เพิ่ม bioavailability</label>
+<label><input type="radio" name="q2" value="b"> ป้องกันการระคายเคือง</label>
+<label><input type="radio" name="q2" value="c"> ปริมาตรถุงน้ำตารับได้จำกัด</label>
+<label><input type="radio" name="q2" value="d"> ลด systemic absorption</label>
+</div>
+
+<!-- 3 -->
+<div class="question">
+<p>3. ยากลุ่มใดมีฤทธิ์ยับยั้ง phospholipase A2</p>
+<label><input type="radio" name="q3" value="a"> NSAIDs</label>
+<label><input type="radio" name="q3" value="b"> Corticosteroids</label>
+<label><input type="radio" name="q3" value="c"> Antihistamines</label>
+<label><input type="radio" name="q3" value="d"> Antibiotics</label>
+</div>
+
+<!-- 4 -->
+<div class="question">
+<p>4. Chloramphenicol เหมาะสำหรับ intraocular infection เพราะเหตุใด</p>
+<label><input type="radio" name="q4" value="a"> ฆ่าเชื้อเร็ว</label>
+<label><input type="radio" name="q4" value="b"> ผ่าน blood-ocular barrier ได้ดี</label>
+<label><input type="radio" name="q4" value="c"> ราคาถูก</label>
+<label><input type="radio" name="q4" value="d"> ไม่เกิด resistance</label>
+</div>
+
+<!-- 5 -->
+<div class="question">
+<p>5. Penicillin G นิยมให้แบบ subconjunctival injection เพราะเหตุใด</p>
+<label><input type="radio" name="q5" value="a"> ออกฤทธิ์เร็ว</label>
+<label><input type="radio" name="q5" value="b"> ไม่ผ่าน cornea เมื่อให้ topical</label>
+<label><input type="radio" name="q5" value="c"> ราคาถูก</label>
+<label><input type="radio" name="q5" value="d"> ลด systemic effect</label>
+</div>
+
+<!-- 6 -->
+<div class="question">
+<p>6. ยาที่ห้ามใช้ในแมวเนื่องจากเสี่ยง retinal degeneration</p>
+<label><input type="radio" name="q6" value="a"> Ciprofloxacin</label>
+<label><input type="radio" name="q6" value="b"> Enrofloxacin ขนาดสูง</label>
+<label><input type="radio" name="q6" value="c"> Gentamicin</label>
+<label><input type="radio" name="q6" value="d"> Tetracycline</label>
+</div>
+
+<!-- 7 -->
+<div class="question">
+<p>7. Atropine ใช้ในม้าอาจทำให้เกิดอันตรายใด</p>
+<label><input type="radio" name="q7" value="a"> Glaucoma</label>
+<label><input type="radio" name="q7" value="b"> Colic จาก gut stasis</label>
+<label><input type="radio" name="q7" value="c"> Retinal damage</label>
+<label><input type="radio" name="q7" value="d"> Keratitis</label>
+</div>
+
+<!-- 8 -->
+<div class="question">
+<p>8. ยาที่เป็น drug of choice สำหรับ KCS ในสุนัข</p>
+<label><input type="radio" name="q8" value="a"> Pilocarpine</label>
+<label><input type="radio" name="q8" value="b"> Cyclosporine</label>
+<label><input type="radio" name="q8" value="c"> Dexamethasone</label>
+<label><input type="radio" name="q8" value="d"> Gentamicin</label>
+</div>
+
+<!-- 9 -->
+<div class="question">
+<p>9. เส้นทางให้ยาที่เหมาะสมที่สุดสำหรับ retinal disease</p>
+<label><input type="radio" name="q9" value="a"> Topical</label>
+<label><input type="radio" name="q9" value="b"> Subconjunctival</label>
+<label><input type="radio" name="q9" value="c"> Intravitreal</label>
+<label><input type="radio" name="q9" value="d"> Oral only</label>
+</div>
+
+<!-- 10 -->
+<div class="question">
+<p>10. Corneal ulcer ห้ามใช้ยาใด</p>
+<label><input type="radio" name="q10" value="a"> Antibiotic</label>
+<label><input type="radio" name="q10" value="b"> NSAIDs</label>
+<label><input type="radio" name="q10" value="c"> Corticosteroid</label>
+<label><input type="radio" name="q10" value="d"> Atropine</label>
+</div>
+
+<!-- 11 -->
+<div class="question">
+<p>11. การใช้ topical corticosteroid ระยะยาวอาจทำให้เกิด</p>
+<label><input type="radio" name="q11" value="a"> Cataract</label>
+<label><input type="radio" name="q11" value="b"> Delay wound healing</label>
+<label><input type="radio" name="q11" value="c"> Hyphema</label>
+<label><input type="radio" name="q11" value="d"> Tear overproduction</label>
+</div>
+
+<!-- 12 -->
+<div class="question">
+<p>12. Fluorescein stain ใช้เพื่อตรวจวินิจฉัยภาวะใด</p>
+<label><input type="radio" name="q12" value="a"> Glaucoma</label>
+<label><input type="radio" name="q12" value="b"> Cataract</label>
+<label><input type="radio" name="q12" value="c"> Corneal ulcer</label>
+<label><input type="radio" name="q12" value="d"> Uveitis</label>
+</div>
+
+<!-- 13 -->
+<div class="question">
+<p>13. Pilocarpine ลด IOP โดยกลไกใด</p>
+<label><input type="radio" name="q13" value="a"> ลด aqueous production</label>
+<label><input type="radio" name="q13" value="b"> เพิ่ม uveoscleral outflow</label>
+<label><input type="radio" name="q13" value="c"> เปิด trabecular meshwork</label>
+<label><input type="radio" name="q13" value="d"> Vasoconstriction</label>
+</div>
+
+<!-- 14 -->
+<div class="question">
+<p>14. Timolol ลด IOP โดย</p>
+<label><input type="radio" name="q14" value="a"> เพิ่ม aqueous outflow</label>
+<label><input type="radio" name="q14" value="b"> ลด aqueous production</label>
+<label><input type="radio" name="q14" value="c"> ทำให้ pupil หด</label>
+<label><input type="radio" name="q14" value="d"> ลด inflammation</label>
+</div>
+
+<!-- 15 -->
+<div class="question">
+<p>15. Cyclosporine ห้ามใช้ในแมวที่มีโรคใด</p>
+<label><input type="radio" name="q15" value="a"> Glaucoma</label>
+<label><input type="radio" name="q15" value="b"> Herpes virus infection</label>
+<label><input type="radio" name="q15" value="c"> Cataract</label>
+<label><input type="radio" name="q15" value="d"> Dry eye</label>
+</div>
+
+<!-- 16 -->
+<div class="question">
+<p>16. การให้ยาหยอดตาถี่ทุก 10 นาที 1 ชั่วโมง มีเป้าหมายเพื่อ</p>
+<label><input type="radio" name="q16" value="a"> ลดการระคายเคือง</label>
+<label><input type="radio" name="q16" value="b"> เพิ่ม peak drug concentration</label>
+<label><input type="radio" name="q16" value="c"> ลด tear wash-out</label>
+<label><input type="radio" name="q16" value="d"> ลด systemic effect</label>
+</div>
+
+<!-- 17 -->
+<div class="question">
+<p>17. Subconjunctival injection เหมาะสำหรับกรณีใด</p>
+<label><input type="radio" name="q17" value="a"> Mild conjunctivitis</label>
+<label><input type="radio" name="q17" value="b"> Severe corneal lesion</label>
+<label><input type="radio" name="q17" value="c"> KCS</label>
+<label><input type="radio" name="q17" value="d"> Cataract</label>
+</div>
+
+<!-- 18 -->
+<div class="question">
+<p>18. เหตุใด ointment จึงมี duration ยาวกว่า solution</p>
+<label><input type="radio" name="q18" value="a"> ความเข้มข้นสูง</label>
+<label><input type="radio" name="q18" value="b"> ระเหยช้า</label>
+<label><input type="radio" name="q18" value="c"> เกาะผิวตาได้นาน</label>
+<label><input type="radio" name="q18" value="d"> ผ่าน cornea ดีกว่า</label>
+</div>
+
+<!-- 19 -->
+<div class="question">
+<p>19. หลักการ rational drug use ใน ophthalmology คือ</p>
+<label><input type="radio" name="q19" value="a"> ใช้ broad spectrum เสมอ</label>
+<label><input type="radio" name="q19" value="b"> ใช้หลายชนิดร่วมกัน</label>
+<label><input type="radio" name="q19" value="c"> เลือกยาตามตำแหน่งและสาเหตุโรค</label>
+<label><input type="radio" name="q19" value="d"> ใช้ steroid ทุกกรณี</label>
+</div>
+
+<!-- 20 -->
+<div class="question">
+<p>20. การใช้ topical anesthetic บ่อยครั้งอาจทำให้</p>
+<label><input type="radio" name="q20" value="a"> Corneal healing ช้า</label>
+<label><input type="radio" name="q20" value="b"> เพิ่ม tear production</label>
+<label><input type="radio" name="q20" value="c"> ลด pain ระยะยาว</label>
+<label><input type="radio" name="q20" value="d"> ลด infection</label>
+</div>
+
+<button type="button" onclick="check()">Submit Quiz</button>
+</form>
+
+<div class="result" id="result"></div>
+</div>
+
+<script>
+const ans = {
+q1:"b", q2:"c", q3:"b", q4:"b", q5:"b",
+q6:"b", q7:"b", q8:"b", q9:"c", q10:"c",
+q11:"b", q12:"c", q13:"c", q14:"b", q15:"b",
+q16:"b", q17:"b", q18:"c", q19:"c", q20:"a"
+};
+
+function check(){
+let score=0;
+for(let q in ans){
+ let s=document.querySelector(`input[name="${q}"]:checked`);
+ if(s && s.value===ans[q]) score++;
+}
+document.getElementById("result").innerHTML =
+`คะแนนที่ได้: ${score} / 20`;
+}
+</script>
+
+</body>
+</html>
